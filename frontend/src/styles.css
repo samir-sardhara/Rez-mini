@@ -1,0 +1,20 @@
+:root{ --bg:#f7fafc; --card:#fff; --accent:#2563eb }
+*{ box-sizing:border-box }
+body{ margin:0; font-family:Inter, system-ui; background:var(--bg); color:#0f172a }
+.app{ max-width:1000px; margin:20px auto; padding:16px }
+.header{ display:flex; justify-content:space-between; align-items:center; margin-bottom:16px }
+.wallet{ background:#fff; padding:8px 12px; border-radius:12px; box-shadow:0 2px 6px rgba(0,0,0,0.06) }
+.grid{ display:grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap:12px }
+.card{ background:var(--card); padding:12px; border-radius:10px; box-shadow:0 6px 16px rgba(2,6,23,0.06); cursor:pointer }
+.muted{ color:#64748b }
+.cashback{ margin-top:8px; font-weight:600 }
+.book-btn{ margin-top:12px; background:transparent; border:1px solid #e2e8f0; padding:8px 10px; border-radius:8px }
+.modal{ position:fixed; inset:0; display:flex; align-items:center; justify-content:center; background:rgba(2,6,23,0.35) }
+.modal-content{ width:90%; max-width:480px; background:var(--card); padding:18px; border-radius:12px; position:relative }
+.close{ position:absolute; right:12px; top:8px; border:none; background:transparent; font-size:18px }
+.offer{ padding:8px 0; font-weight:600 }
+.slots{ margin-top:12px }
+.primary{ background:var(--accent); color:white; border:none; padding:10px 14px; border-radius:8px }
+.toast{ position:fixed; right:20px; bottom:20px; background:#fff; padding:16px; border-radius:10px; box-shadow:0 8px 24px rgba(2,6,23,0.12) }
+.footer{ text-align:center; margin-top:24px; color:#94a3b8 }
+@media (max-width:500px){ .app{ padding:10px } .modal-content{ width:95% } }
